@@ -44,7 +44,7 @@ So, we blocked them. I know, not exactly in the spirit of this project, but I re
 
 ![Screenshot 2024-08-20 173422](https://github.com/user-attachments/assets/74246a2d-25e0-4975-ac63-06ec38a55b58)
 
-By the end of the day, we had over 13,000 attempts! Super cool.
+By the end of the day, we had over 8,000 attempts! Super cool.
  
 
 ## A Successful Hunt-- Conclusion
