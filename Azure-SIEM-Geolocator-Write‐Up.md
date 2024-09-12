@@ -51,6 +51,6 @@ By the end of the day, we had over 13,000 attempts! Super cool.
 
 ![Screenshot 2024-08-22 132422](https://github.com/user-attachments/assets/4aaed049-f4db-46da-8b0e-50db43475208)
 
-To add some extra flair, I decided to use Azure's Sentinel and LAW to make a geolocation heat map to see where each attack was coming from. Despite the big bot attack from Ukraine, I feel we got a lot of great hits. As someone who is just emerging into the cybersecurity space, I'd highly recommend any one interested in Blue Team security to check this one out! 
+To add some extra flair, I decided to use Azure's Sentinel and LAW to make a geolocation heat map to see where each attack was coming from on the 2nd day. Despite the big bot attack from Ukraine, I feel we got a lot of great hits. As someone who is just emerging into the cybersecurity space, I'd highly recommend any one interested in Blue Team security to check this one out! 
 
 Thanks for dropping by!
